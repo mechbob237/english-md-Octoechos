@@ -425,7 +425,7 @@ Jesus having risen from the grave, as He foretold, hath given us life eternal, a
 
 ### Ode I
 
-*Canon of the Resurrection
+#### Canon of the Resurrection
 
 *Irmos:* Thy victorious right arm hath in godly manner been glorified in strength; for as almighty, O Immortal One, it smote the adversary, fashioning anew the path of the deep for the Israelites.
 
@@ -445,7 +445,7 @@ Christ deifieth me, assuming my flesh; Christ exalteth me, humbling Himself; Chr
 
 Crucified, Christ lifteth me up; put to death, Christ raiseth me up with Himself. Christ giveth me life. Wherefore, clapping my hands unto Christ Who of thee had become incarnate: the Only-begotten One, one in hypostasis, the Son Who is known in two natures, for He hath been glorified.
 
-*Canon of the Theotokos
+#### Canon of the Theotokos
 
 *Irmos:* Thy victorious right arm… (See above, first canon)
 
