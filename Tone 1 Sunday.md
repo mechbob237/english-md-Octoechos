@@ -235,7 +235,7 @@ Seeing thee alone as higher than the heavens, the radiance of God, the throne of
 
 *Now & ever…:* Through the entreaties of the pure divine Maiden, O Christ, bring peace to the world, casting the power of the enemy down beneath the feet of the faithful and, establishing unutterable tranquility thereby, preserve it forever. Then, “It is truly meet…”, and the rest as usual. Dismissal. — 
 
-# SUNDAY MORNING, AT NOCTURNS 
+# Sunday Morning, at Nocturns
 
 ### Ode I
 
@@ -263,13 +263,14 @@ O Father, the immutable Son, Who as God was begotten of Thee, without corruption
 
 *Now & ever…:* From thee, He Who transcendeth time issued forth within time without seed: the Invisible One made Himself like unto us, teaching us the single Essence and Dominion of the Father, the Son and the Spirit, O Theotokos; wherefore, we glorify thee. 
 
-Lord, have mercy! *Thrice
+Lord, have mercy! *Thrice*
 
-*Sessional hymn, in Tone I: Spec. Mel.: “Thy tomb, O Savior…”—
+# Sessional Hymn
+*Tone I: Spec. Mel.: “Thy tomb, O Savior…”—*
 
 Let us all worship the Father and the Son, and the upright Spirit Who is equal to them. Glory to the uncreated Trinity, the all-divine Power, Whom the ranks of the incorporeal beings glorify! This day let us who are born on earth praise Him faithfully with fear.
 
-*Glory…, Now & ever…: Theotokion— 
+*Glory…, Now & ever…: Theotokion—*
 
 dwelling-place of God.
 
@@ -279,7 +280,7 @@ dwelling-place of God.
 
 Shine upon me the splendors of Thy deifying effulgence, O three-Sunned Godhead, that the beauty of Thy divine radiance, which passeth understanding, and the sweet and light-giving communion thereof, may be perceived by the eyes of my heart.
 
-Ofold, Thou didst establish the heavens and all their power by Thine all-accomplishing Word and the consubstantial Spirit of Thy mouth, O Lord, with Whom Thou hast dominion over all things in the thrice-effulgent sole dominion of the Godhead.
+Of old, Thou didst establish the heavens and all their power by Thine all-accomplishing Word and the consubstantial Spirit of Thy mouth, O Lord, with Whom Thou hast dominion over all things in the thrice-effulgent sole dominion of the Godhead.
 
 *Glory…:* In that Thou hast created me according to Thine image and likeness, O divine and all-accomplishing Trinity, Thou unconfused Unity, give me understanding and enlighten me, that I may do Thy holy will, which is good and perfect in strength.
 
@@ -293,17 +294,17 @@ O Trinity Who hast sole dominion, Who wast well pleased that the pristine array 
 
 Now nature which, in Thy goodness Thou didst bring into existence, hymneth Thee, the only three-Sunned Godhead, asking deliverance from transgressions and perils, from misfortunes and tribulations.
 
-*Glory…:* With faith we glorify the Father, the Son and the Holy Spirit, the one Essence <<10>>Whom, ineffable and not easily described, we have come to know as our Initiator in the mystery of the one, three-Sunned Godhead, O all-pure one.
+*Glory…:* With faith we glorify the Father, the Son and the Holy Spirit, the one Essence Whom, ineffable and not easily described, we have come to know as our Initiator in the mystery of the one, three-Sunned Godhead, O all-pure one.
 
 ### Ode VI
 
 *Irmos:* The uttermost abyss hath engulfed us, and there is none to deliver us. We are accounted as lambs for the slaughter. Save Thy people, O our God, for Thou art the strength and correction of the weak!
 
-Being equal in power and identical in will, O transcendent Trinity, Thou art a simple and indivisible Unity; wherefore, preserve us by Thy power. Twice
+Being equal in power and identical in will, O transcendent Trinity, Thou art a simple and indivisible Unity; wherefore, preserve us by Thy power. *Twice*
 
 *Glory…:* By thy will, in that Thou art good, Thou didst form all the ages out of nothing, O unapproachable Trinity, and Thou didst likewise create man. Deliver me now from every evil circumstance.
 
-*Now & ever…:* Thou wast the dwellingplace of the never-setting Sun Who omnipotently created the great luminaries and set them in their ranks, O all-pure Virgin Bride of God; deliver me now from the darkness of the passions. Lord, have mercy! Thrice Sessional hymn, in Tone I: Spec. Mel.: “Thy tomb, O Savior…”"—
+*Now & ever…:* Thou wast the dwelling-place of the never-setting Sun Who omnipotently created the great luminaries and set them in their ranks, O all-pure Virgin Bride of God; deliver me now from the darkness of the passions. Lord, have mercy! Thrice Sessional hymn, in Tone I: Spec. Mel.: “Thy tomb, O Savior…”"—
 
 O ye mortals, with fear let us worship the Holy Trinity, the indivisible Essence, Who is distinct in three Persons without being separated, and abideth indivisibly in the essence of the Godhead; and let us glorify the all-good God as Creator and Master.
 
@@ -341,25 +342,15 @@ It is truly meet to glorify Thee, the Word of God, before Whom the cherubim trem
 
 *The rest of Nocturns, and the dismissal.
 
-# SUNDAY MORNING AT MATINS
+# Sunday Morning, at Matins
 
-*After the Six Psalms, we chant “God is the Lord…”, in Tone I, and sing the resurrectional troparion, twice, and the theotokion, once (see Great Vespers, page 5). Then the usual chanting of the Psalter. After the first chanting of the Psalter [the 2nd Kathisma], these resurrectional sessional hymns, in Tone I—
+*After the Six Psalms, we chant “God is the Lord…”, in Tone I, and sing the resurrectional troparion, twice, and the theotokion, once (see Great Vespers, page 5). Then the usual chanting of the Psalter. After the first chanting of the Psalter [the 2nd Kathisma], these resurrectional sessional hymns, in Tone I—*
 
 The soldiers guarding Thy tomb, O Savior, became as dead men because of the radiance of the angel who appeared before them, proclaiming the resurrection to the women. We glorify Thee, the Destroyer of corruption, and we bow down before Thee, our one God Who hast risen from the grave.
 
-Stichos: Arise, O Lord my God, let Thy hand be lifted high; forget not Thy paupers to the end.
+*Stichos:* Arise, O Lord my God, let Thy hand be lifted high; forget not Thy paupers to the end.
 
 Nailed to the Cross of Thine own will, and laid in the tomb as one dead, O compassionate Bestower of life, by Thy death Thou didst break the dominion [of death], O Mighty One; for the gate keepers of hades trembled before Thee, the Might in three Hypostases, the one Sovereignty and Dominion, Whom all mortals hymn and the hosts of heaven glorify, the essential Unity in three Hypostases, Who is worshipped with faith by all.
-
-We magnify Thee, the Godhead, the Lord of the cherubim, the incomparable divine Origin of the seraphim, the indivisible Trinity in Unity.
-
-I worship God: the unoriginate Father, the Son Who is equally without beginning, and the Spirit. With hymns let us honor the one indivisible and unified Essence, the threefold Unity.
-
-Shine forth Thy dazzling lightning flashes upon me, O my God in three Hypostases, Creator of all, and show me to be a splendid, luminous and immutable habitation of Thine unapproachable glory.
-
-With fear let us glorify Christ the Bestower of life, Who ineffably became incarnate of the Virgin, for the cherubim tremble and quake before Him, and the angelic armies glorify Him. and the dismissal.
-
-
 
 Glory…, Now & ever…: Theotokion—
 
@@ -379,7 +370,7 @@ The repentance of the thief stole paradise, and the lamentation of the myrrh-bea
 
 *Songs of Ascent, in Tone I, the verses being repeated
 
-# Antiphon I 
+### Antiphon I 
 
 When I am sorrowful, hearken unto my pain, O Lord. Unto Thee do I cry.
 
@@ -389,7 +380,7 @@ Unceasing divine desire befitteth those in the wilderness, who are beyond this v
 
 *Now & ever…:* The foregoing is repeated.
 
-Antiphon II 
+### Antiphon II 
 
 Thou hast brought me up to the mountains of Thy laws, O God. Illumine me with the virtues, that I may hymn Thee. 
 
@@ -403,27 +394,32 @@ those who said to me: Let us enter into the courts of the Lord. There is great f
 
 there, when the thrones are set up, all the tribes and nations of the earth will be judged.
 
-*Glory…:* Itis meet and fitting to offer honor and
+*Glory…:* It is meet and fitting to offer honor and worship, glory and power unto the Holy Spirit, as to the Father and the Son, for the Trinity is a unity in nature, but not in Persons.
 
-worship, glory and power unto the Holy Spirit, as to the Father and the Son, for the Trinity is a unity in nature, but not in Persons.
+*Now & ever…:* The foregoing is repeated. 
 
-*Now & ever…:* The foregoing is repeated. Prokimenon, in Tone I— Now will I arise, saith the Lord; I will establish
+# Prokimenon
 
-them in salvation, I will be manifest therein. Stichos: The words of the Lord are pure words. Let every breath praise the Lord. The appointed Resurrectional Gospel. Then, this resurrectional hymn, in Tone VI—
+*Tone I—* Now will I arise, saith the Lord; I will establish them in salvation, I will be manifest therein.
+
+Stichos: The words of the Lord are pure words.
+
+*Let every breath praise the Lord. The appointed Resurrectional Gospel. Then, this resurrectional hymn, in Tone VI—*
 
 Having beheld the resurrection of Christ, let us worship the holy Lord Jesus, the only Sinless One. We worship Thy Cross, O Christ, and Thy holy resurrection we hymn and glorify. For Thou art our God, and we know none other beside Thee, we call upon Thy name. O come, all ye faithful, let us worship Christ’s holy resurrection, for behold, through the Cross joy hath come to all the world. Ever blessing the Lord, we hymn His resurrection; for, having endured crucifixion, He hath destroyed death by death. Psalm 50: “Have mercy on me, O God…”
 
 *Glory…:* Through the prayers of the apostles, O Merciful One, blot out the multitude of our transgressions.
 
-*Now & ever…:* Through the prayers of the Theotokos, O Merciful One, blot out the multitude of our transgressions. Then, in Tone VI:
+*Now & ever…:* Through the prayers of the Theotokos, O Merciful One, blot out the multitude of our transgressions. 
 
-Have mercy on me, O God, according to Thy great mercy; and according to the multitude of Thy compassions, blot out my transgression. Then, this sticheron:
+*Then, in Tone VI:*
+Have mercy on me, O God, according to Thy great mercy; and according to the multitude of Thy compassions, blot out my transgression. *Then, this sticheron:*
 
 Jesus having risen from the grave, as He foretold, hath given us life eternal, and great mercy.
 
 “Through the mercy and compassions and love for mankind…” 
 
-*The Canons, in Tone I: of the Resurrection, with 4 troparia; that of the Cross & the Resurrection, with 3 troparia; that of the Theotokos, with 3 troparia; and that from the Menaion, with 4 troparia. If a saint with 6 troparia is being celebrated, then the Canon of the Cross & Resurrection hath 2 troparia, as doth that of the Theotokos.
+*The Canons, in Tone I: of the Resurrection, with 4 troparia; that of the Cross & the Resurrection, with 3 troparia; that of the Theotokos, with 3 troparia; and that from the Menaion, with 4 troparia. If a saint with 6 troparia is being celebrated, then the Canon of the Cross & Resurrection hath 2 troparia, as doth that of the Theotokos.*
 
 ### Ode I
 
