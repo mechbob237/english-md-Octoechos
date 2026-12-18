@@ -44,11 +44,11 @@ The world was renewed at thy birthgiving, O Maiden Theotokos, thou salvation of 
 
 The prophet called thee the cloud of the everlasting Light, O Virgin; for Christ our God, the Word of the Father, Who shone forth from thee, descending from thee like the dew upon the fleece, hath enlightened the world and abolished deception. We entreat thee, O all-pure one: Cease thou never to beseech Him earnestly in behalf of us who confess thee to be the true Theotokos.
 
-*Then, “Now lettest Thou Thy servant depart…”, Trisagion, through Our Father…, the resurrectional troparion, Glory…, Now & ever…
+*Then, “Now lettest Thou Thy servant depart…”, Trisagion, through Our Father…, the resurrectional troparion, Glory…, Now & ever…, its Theotokion.*
 
 # Saturday Evening, at Great Vespers
 
-*After the Introductory Psalm [103], the usual chanting from the Psalter [The 1st Kathisma]. On “Lord, I have cried…”, 10 stichera. If the Menaion hath a doxasticon, it is chanted on Glory…. If there be no doxasticon, we chant Glory…, Now & ever…, the dogmaticon of the tone. The Resurrectional Stichera, in Tone I—
+*After the Introductory Psalm [103], the usual chanting from the Psalter [The 1st Kathisma]. On “Lord, I have cried…”, 10 stichera. If the Menaion hath a doxasticon, it is chanted on Glory…. If there be no doxasticon, we chant Glory…, Now & ever…, the dogmaticon of the tone. The Resurrectional Stichera, in Tone I—*
 
 *Stichos:* Bring my soul out of prison, that I may confess Thy name.
 
@@ -62,7 +62,7 @@ Encircle Sion and embrace it, O ye people, and therein give glory unto Him Who h
 
 Come, ye people, let us hymn and worship Christ, glorifying His resurrection from the dead; for He is our God, Who hath delivered the world from the deception of the enemy.
 
-Stichos: Let Thine ears be attentive to the voice of my supplication.
+*Stichos:* Let Thine ears be attentive to the voice of my supplication.
 
 Make merry, O ye heavens! Trumpet forth, ye foundations of the earth! Cry aloud in gladness, O ye mountains! For, lo! Emmanuel hath nailed our sins to the Cross; He hath slain death, granting us life, having raised up Adam, in that He loveth mankind.
 
@@ -76,7 +76,9 @@ Standing before Thy life-receiving tomb, unworthy as we are, we offer glorificat
 
 *Stichos:* From the morning watch until night, from the morning watch let Israel hope in the Lord.
 
-Let us hymn the Word Who with the Father is equally without beginning and equally everlasting, Who issued forth ineffably from the Virgin’s womb, Who of His own will accepted the Cross and death for our sake, and rose from the dead in glory; and let us say: O Lord, Bestower of life, Thou Savior of our souls, glory be to Thee! And these stichera of the all-holy Theotokos in Tone I, the composition of Paul of Amorium, which are chanted when there is no Menaion, or at Litia. Spec. Mel.: “Joy of the ranks of heaven…”°—
+Let us hymn the Word Who with the Father is equally without beginning and equally everlasting, Who issued forth ineffably from the Virgin’s womb, Who of His own will accepted the Cross and death for our sake, and rose from the dead in glory; and let us say: O Lord, Bestower of life, Thou Savior of our souls, glory be to Thee! 
+
+*And these stichera of the all-holy Theotokos in Tone I, the composition of Paul of Amorium, which are chanted when there is no Menaion, or at Litia. Spec. Mel.: “Joy of the ranks of heaven…”—*
 
 *Stichos:* For with the Lord there is mercy, and with Him is plenteous redemption; and He shall redeem Israel out of all his iniquities.
 
@@ -84,7 +86,7 @@ O Theotokos, Mistress of the world, who gavest birth to the Savior, who art more
 
 *Stichos:* O praise the Lord, all ye nations; praise Him all ye peoples.
 
-O Maiden, who art the portal of compassion, with faith I entreat thee, that thou disdain not my lowly soul; but do thou quickly take pity and save it from the abyss of mine offenses; and having restored thy grace within me, enlighten roe, O pure Virgin.
+O Maiden, who art the portal of compassion, with faith I entreat thee, that thou disdain not my lowly soul; but do thou quickly take pity and save it from the abyss of mine offenses; and having restored thy grace within me, enlighten me, O pure Virgin.
 
 *Stichos:* For He hath made His mercy to prevail over us, and the truth of the Lord abideth forever.
 
@@ -103,7 +105,7 @@ Stichos: The Lord is clothed with strength and He hath girt Himself.
 Stichos: For He hath established the world which shall not be shaken.
 Stichos: Holiness becometh Thy house, O Lord, unto length of days.
 
-*Then the usual litany. “Vouchsafe, O Lord…” The litany: “Let us complete our evening prayer…”, and the rest. And after the exclamation, we chant the sticheron idiomelon of the feast of the church, and performing Litia in the narthex, we chant the stichera of Paul of Amorium, or whatever the superior desireth. And after the, usual prayers, we enter the church proper, chanting the Aposticha stichera, in Tone I—*
+*Then the usual litany. “Vouchsafe, O Lord…” The litany: “Let us complete our evening prayer…”, and the rest. And after the exclamation, we chant the sticheron idiomelon of the feast of the church, and performing Litia in the narthex, we chant the stichera of Paul of Amorium, or whatever the superior desireth. And after the usual prayers, we enter the church proper, chanting the Aposticha stichera, in Tone I—*
 
 By Thy passion have we been freed from passions, O Christ, and by Thy resurrection have we been delivered from corruption. O Lord, glory be to Thee!
 
@@ -113,19 +115,19 @@ Let creation rejoice! Let the heavens make merry! Let the nations clap their han
 
 *Stichos:* For He hath established the world which shall not be shaken.
 
-As King of heaven and earth, O Unapproachable One, Thou wast of Thine own will crucified in Thy love for mankind, and Hades, rejoiced, And Adam, beholding Thee, his Fashioner, in the nethermost parts, arose. O the wonder! How is it that the Life ofall hath tasted death? Yet Thou didst desire to enlighten the world which crieth aloud and saith: O Lord, Who hast risen from the dead, glory be to Thee!
+As King of heaven and earth, O Unapproachable One, Thou wast of Thine own will crucified in Thy love for mankind, and Hades, rejoiced, And Adam, beholding Thee, his Fashioner, in the nethermost parts, arose. O the wonder! How is it that the Life of all hath tasted death? Yet Thou didst desire to enlighten the world which crieth aloud and saith: O Lord, Who hast risen from the dead, glory be to Thee!
 
 *Stichos:* Holiness becometh Thy house, O Lord, unto length of days.
 
 The myrrh-bearing women arrived at Thy tomb with haste and lamentation, bearing myrrh; and failing to find Thine all-pure body, yet learning from the angel of the new and all-glorious wonder, they said to the apostles: “The Lord is risen, granting the world great mercy!”
 
-*Glory…, from the Menaion, if there is a doxasticon provided.
+*Glory…, from the Menaion, if there is a doxasticon provided.*
 
-*If not, Glory…, Now & ever…: Theotokion—
+*If not, Glory…, Now & ever…: Theotokion—*
 
 Behold, the prophecy of Isaiah hath been fulfilled, for a Virgin hath given birth, and after giving birth hath remained a Virgin as before. For God was born; therefore He began nature anew. O Mother of God, disdain not the supplications of thy servants, which are offered unto thee in thy temple; but as thou bearest the Compassionate One in thine arms, have pity on thy servants, and beseech Him that our souls be saved.
 
-*Then, “Now lettest Thou Thy servant depart…” Trisagion through Our Father. Resurrectional troparion, in Tone I—
+*Then, “Now lettest Thou Thy servant depart…” Trisagion through Our Father. Resurrectional troparion, in Tone I—*
 
 When the stone had been sealed by the Jews, and the soldiers were guarding Thine all-pure body, Thou didst arise on the third day, O Savior, granting life to the world. Wherefore, the hosts of heaven cried out to Thee, O Bestower of life: Glory to Thy resurrection, O Christ! Glory to Thy kingdom! Glory to Thy dispensation, O Thou Who alone lovest mankind!
 
@@ -177,8 +179,6 @@ Incline thine ear unto me, O good one, behold mine oppression and the increase o
 
 *Now & ever…:* The power of the Most High overshadowed thee with the visitation of the divine Spirit, O Virgin, and then, beyond nature, the Lord of all, having endowed flesh and soul with life, united them to Himself, bringing Christ, into the hearts of those who hymn Thee with faith, granting us the peace which passeth understanding. Wherefore, hastening from the night of ignorance to the day by Thy light, we glorify Thee, Who lovest mankind.
 
-
-
 Once, foreseeing thee, O all-hymned one, as a divine, unquarried mountain, Daniel manifestly cried out: From thee let the Stone of divine generation be cut: Christ, the Savior of the world! Honoring Him now, we, the faithful, praise thee, O Bride of God.
 
 I have fallen under many dangers, wretch that I am, and, praying with pain of heart and weeping, I, thy servant, cry out unashamedly: O Theotokos, deliver my lowliness from besetting perils, and fill me with gladness!
@@ -197,9 +197,9 @@ Bound through malice by the chains of the enemy, I have been cast down to the ba
 
 *Now & ever…:* Of old, the choir of the divine prophets proclaimed the images of thy birthgiving, O Virgin, calling thee the radiant cloud, the lampstand, the jar, the table, the dew of heaven, the bread, the manna and the door, the throne and the palace, the rod and paradise, in that thou gavest birth to Christ. 
 
-*Then, “Lord, have mercy!”, thrice; Glory…, Now & ever…
+*Then, “Lord, have mercy!”, thrice; Glory…, Now & ever…*
 
-Sessional hymn, in Tone I—
+# Sessional Hymn
 
 Fleeing with love to thy goodness, we all know thee to be the Mother of God, who wast truly revealed as a virgin even after giving birth; for we sinners have thee as our intercessor, and we have acquired thee as our salvation amid misfortunes, the only most immaculate one.
 
@@ -241,7 +241,7 @@ Seeing thee alone as higher than the heavens, the radiance of God, the throne of
 
 ### Ode I
 
-*The priest saith: “Blessed is our God…”, and we say: Amen. Glory to Thee, our God, glory to Thee. O heavenly King… Trisagion through Our Father… Priest: For Thine is the kingdom… And we say: Amen. Lord, have mercy (12 times), Glory…, Now & ever…, O come, let us worship (thrice). Psalm 50 (Have mercy on me, O God…) And then, the Canon to the Holy & Life-creating Trinity, the acrostic whereof is “I hymn Thee, the one three-Sunned Essence”, the composition of Metrophanes of Smyrna, in Tone I—
+*The priest saith: “Blessed is our God…”, and we say: Amen. Glory to Thee, our God, glory to Thee. O heavenly King… Trisagion through Our Father… Priest: For Thine is the kingdom… And we say: Amen. Lord, have mercy (12 times), Glory…, Now & ever…, O come, let us worship (thrice). Psalm 50 (Have mercy on me, O God…) And then, the Canon to the Holy & Life-creating Trinity, the acrostic whereof is “I hymn Thee, the one three-Sunned Essence”, the composition of Metrophanes of Smyrna, in Tone I—*
 
 *Irmos:* Thy victorious right arm hath in godly manner been glorified in strength; for as almighty, O Immortal One, it smote the adversary, fashioning anew the path of the deep for the Israelites.
 
