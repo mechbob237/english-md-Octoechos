@@ -199,7 +199,7 @@ Bound through malice by the chains of the enemy, I have been cast down to the ba
 
 *Then, “Lord, have mercy!”, thrice; Glory…, Now & ever…*
 
-# Sessional Hymn
+### Sessional Hymn
 
 Fleeing with love to thy goodness, we all know thee to be the Mother of God, who wast truly revealed as a virgin even after giving birth; for we sinners have thee as our intercessor, and we have acquired thee as our salvation amid misfortunes, the only most immaculate one.
 
@@ -310,7 +310,7 @@ Being equal in power and identical in will, O transcendent Trinity, Thou art a s
 
 O ye mortals, with fear let us worship the Holy Trinity, the indivisible Essence, Who is distinct in three Persons without being separated, and abideth indivisibly in the essence of the Godhead; and let us glorify the all-good God as Creator and Master.
 
-Glory…, Now & ever…: Theotokion—
+*Glory…, Now & ever…: Theotokion—*
 
 Guide aright my wretched soul, O pure one, and have pity on it which, for the multitude of my transgressions, hath stumbled headlong into the pit of destruction, O most immaculate one; and at the dread hour of my death rescue it from the accusing demons and from every torment.
 
@@ -354,23 +354,23 @@ The soldiers guarding Thy tomb, O Savior, became as dead men because of the radi
 
 Nailed to the Cross of Thine own will, and laid in the tomb as one dead, O compassionate Bestower of life, by Thy death Thou didst break the dominion [of death], O Mighty One; for the gate keepers of hades trembled before Thee, the Might in three Hypostases, the one Sovereignty and Dominion, Whom all mortals hymn and the hosts of heaven glorify, the essential Unity in three Hypostases, Who is worshipped with faith by all.
 
-Glory…, Now & ever…: Theotokion—
+*Glory…, Now & ever…: Theotokion—*
 
 We who with love flee to thy goodness all know thee to be the Mother of God, who even after giving birth wast truly shown to be a virgin; for thee do we sinners have as our intercession, and we have acquired thee, who alone art most immaculate, as our salvation amid perils. 
 
-*After the second chanting of the Psalter [the 3rd Kathisma], these resurrectional Sessional Hymns, in Tone I: Spec. Mel.: “When the stone had been sealed…”—
+*After the second chanting of the Psalter [the 3rd Kathisma], these resurrectional Sessional Hymns, in Tone I: Spec. Mel.: “When the stone had been sealed…”—*
 
 Very early the women arrived at the tomb and, beholding the appearance of the angel, they trembled. The tomb shone forth life, and the miracle filled them with awe. Wherefore, going to the disciples, they proclaimed the resurrection: Christ hath made hell captive, in that He alone is mighty and powerful; and destroying the fear of damnation by the Cross, He hath raised up with Himself all who had Lord. Thou didst rise on the third day, O Savior, with Thee raising Adam up from corruption. Wherefore, the hosts of heaven cried out to Thee, O Christ, Bestower of life: Glory to Thy resurrection! Glory to Thy condescension, O Thou Who alone lovest mankind!
 
-*Glory…, Now & ever…: Theotokion—
+*Glory…, Now & ever…: Theotokion—*
 
 O Mary, precious receptacle of the Master, raise us up who have fallen into the chasm of grievous despondency, transgressions and sorrows; for thou art salvation, help and mighty intercession for sinners, and thou savest thy servants
 
-*Then, “Blessed are the blameless in the way…”, followed by the troparia “The assembly of the angels…”. Little litany, and this hypacoi, in Tone I—
+*Then, “Blessed are the blameless in the way…”, followed by the troparia “The assembly of the angels…”. Little litany, and this hypacoi, in Tone I—*
 
 The repentance of the thief stole paradise, and the lamentation of the myrrh-bearers announced joy: for Thou didst arise, O Christ God, granting great mercy to the world.
 
-*Songs of Ascent, in Tone I, the verses being repeated
+*Songs of Ascent, in Tone I, the verses being repeated*
 
 ### Antiphon I 
 
@@ -437,7 +437,7 @@ Thou didst assume mortality for my sake and didst surrender Thy soul unto death,
 
 *Theotokion:* Rejoice, O well-spring of grace! Rejoice, O ladder and door of heaven! Rejoice, O lampstand and golden jar, thou unquarried mountain, who for the world gavest birth unto Christ, the Bestower of life!
 
-*Canon of the Cross & the Resurrection
+#### Canon of the Cross & the Resurrection
 
 *Irmos:* Christ is born…
 
@@ -459,7 +459,7 @@ Immeasurable is the depth of thine incomprehensible birthgiving, O most pure one
 
 ### Ode III
 
-*Canon of the Resurrection
+#### Canon of the Resurrection
 
 *Irmos:* O Thou Who alone hast known the weakness of human nature, having in Thy mercy formed Thyself therein: Thou girdest me about with power from on high, that I may chant to Thee: Holy is the living temple of Thine ineffable glory, O Thou Who lovest mankind!
 
@@ -467,7 +467,9 @@ As God, O Good One, Thou hast taken pity on me who have fallen; and it being Thy
 
 As enhypostatic Life, O Christ, clothing Thyself in me who have become corrupt, in that Thou art the God of loving-kindness, and descending to my mortal dust, O Master, Thou didst destroy the dominion of death; and having risen after three days of death, Thou hast clothed me in incorruption.
 
-Theotokion: Conceiving God in thy womb through the all-holy Spirit, O Virgin, thou didst remain unconsumed; for the bush which burned without being consumed clearly, to Moses the Law-giver, proclaimed thee before-
+Theotokion: Conceiving God in thy womb through the all-holy Spirit, O Virgin, thou didst remain unconsumed; for the bush which burned without being consumed clearly, to Moses the Law-giver, proclaimed thee before [missing]
+
+#### Canon of the Cross and Resurrection
 
 To Christ God, Who took the lost sheep upon His shoulder and by the Tree erased its sin, let us cry aloud: Holy art Thou, O Lord, Who hast lifted up our horn!
 
@@ -475,7 +477,7 @@ O ye faithful, in truth and a godly spirit let us serve Him Who led Christ, the 
 
 Theotokion: Unto Him Who is God over all, the Son Who without seed willingly became incarnate of the Virgin, and by His divine power preserved her who gave Him birth as a pure virgin even after birthgiving, let us cry: Holy art Thou, O Lord!
 
-Canon of the Theotokos
+#### Canon of the Theotokos
 
 *Irmos:* O Thou Who alone hast known… (See above, first canon)
 
@@ -487,7 +489,7 @@ Accounted worthy to perceive the transcendent Mind as far as he was able, Gabrie
 
 ### Ode IV
 
-Canon of the Resurrection
+#### Canon of the Resurrection
 
 *Irmos:* Gazing with the eyes of foresight upon thee, the mountain overshadowed by the grace of God, Habbakuk prophesied that the Holy One of Israel would come forth from thee, for our salvation and restoration.
 
