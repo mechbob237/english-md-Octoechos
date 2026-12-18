@@ -1,4 +1,4 @@
-#SATURDAY EVENING AT SMALL VESPERS#
+# Saturday Evening, at Little Vespers
 
 *On “Lord, I have cried…”, 4 stichera, the composition of our venerable father John of Damascus, in Tone I—*
 
@@ -44,7 +44,7 @@ Glory…, Now & ever…: Dogmatic theotokion, in the same tone—
 
 The prophet called thee the cloud of the everlasting Light, O Virgin; for Christ our God, the Word of the Father, Who shone forth from thee, descending from thee like the dew upon the fleece, hath enlightened the world and abolished deception. We entreat thee, O all-pure one: Cease thou never to beseech Him earnestly in behalf of us who confess thee to be the true Theotokos, Then, “Now lettest Thou Thy servant depart…”, Trisagion, through Our Father…, the resurrectional troparion, Glory…, Now & ever…, 
 
-#SATURDAY EVENING AT GREAT VESPERS
+# Saturday Evening, at Great Vespers
 
 *After the Introductory Psalm [103], the usual chanting from the Psalter [The 1st Kathisma]. On “Lord, I have cried…”, 10 stichera. If the Menaion hath a doxasticon, it is chanted on Glory…. If there be no doxasticon, we chant Glory…, Now & ever…, the dogmaticon of the tone. The Resurrectional Stichera, in Tone I—
 
@@ -131,7 +131,7 @@ When the stone had been sealed by the Jews, and the soldiers were guarding Thine
 
 *And the rest of the service followeth in order.*
 
-# Compline
+# Saturday Evening, at Compline
 
 *The priest saith: Blessed is our God..., and we respond: Amen. Glory to Thee, O God, glory to Thee. O heavenly King…, Trisagion through Our Father. Lord, have mercy (12 times). Glory…, Now & ever… O come, let us worship… (thrice). Psalm 50 (Have mercy on me, O God…); Psalm 69 (O God, be attentive unto helping me…); and Psalm 142 (O Lord, hear my prayer…). Then, Glory to God in the highest…, and the Symbol of Faith (I believe in one God…).*
 
