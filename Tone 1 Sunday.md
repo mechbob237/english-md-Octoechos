@@ -1,9 +1,15 @@
 # Saturday Evening, at Little Vespers
+
 *On “Lord, I have cried…”, 4 stichera, the composition of our venerable father John of Damascus, in Tone I—*
+
 *Stichos:* From the morning watch until night, from the morning watch let Israel hope in the Lord.
+
 Accept Thou our evening prayers, O holy Lord, and grant us remission of sins, as Thou alone art He Who hath shown forth the resurrection in the world.
+
 *Stichos:* For with the Lord there is mercy, and with Him is plenteous redemption; and He shall redeem Israel out of all his iniquities.
+
 *The foregoing sticheron is repeated.*
+
 *Stichos:* O praise the Lord, all ye nations; praise Him, all ye peoples.
 
 Encircle Sion and embrace it, O ye people, and therein give glory unto Him Who hath risen from the dead; for He is our God, Who hath delivered us from our iniquities.
@@ -12,11 +18,11 @@ Encircle Sion and embrace it, O ye people, and therein give glory unto Him Who h
 
 Come, ye people, let us hymn and worship Christ, glorifying His resurrection from the dead; for He is our God, Who hath delivered the world from the deception of the enemy.
 
-*Glory…, Now & ever…: Dogmatic theotokion—
+*Glory…, Now & ever…: Dogmatic theotokion—*
 
 Today is the festival of the Virgin, O brethren! Let creation leap for joy; let mankind join chorus. For the holy Theotokos hath called us together, she who is the undefiled treasure of virginity, the noetic paradise of the Second Adam, the preserver of the unity of the two natures, the triumph of the reconciliation of salvation, the bridal chamber wherein the Word truly espoused the flesh, the light cloud which bore within her body Him Who is over the cherubim. Through her supplications, O Christ God, save Thou our souls!
 
-*Then, “O gladsome Light…”. The Prokimenon, “The Lord is king…”, with its stichoi. And after “Vouchsafe, O Lord…”, the priest doth not intone the litanies, but we chant the first sticheron of the resurrectional aposticha, in Tone I— 
+*Then, “O gladsome Light…”. The Prokimenon, “The Lord is king…”, with its stichoi. And after “Vouchsafe, O Lord…”, the priest doth not intone the litanies, but we chant the first sticheron of the resurrectional aposticha, in Tone I—*
 
 By Thy Passion have we been freed from passions, O Christ, and by Thy resurrection have we been delivered from corruption. O Lord, glory be to Thee!
 
@@ -34,9 +40,11 @@ Beset by desperate tribulations, yet possessed of thine intercession alone, O pu
 
 The world was renewed at thy birthgiving, O Maiden Theotokos, thou salvation of the faithful and ever-vigilant intercessor for those who piously entreat thee: O all-pure one, cease thou never to pray earnestly in behalf of all who hymn thee!
 
-Glory…, Now & ever…: Dogmatic theotokion, in the same tone—
+*Glory…, Now & ever…: Dogmatic theotokion, in the same tone—*
 
-The prophet called thee the cloud of the everlasting Light, O Virgin; for Christ our God, the Word of the Father, Who shone forth from thee, descending from thee like the dew upon the fleece, hath enlightened the world and abolished deception. We entreat thee, O all-pure one: Cease thou never to beseech Him earnestly in behalf of us who confess thee to be the true Theotokos, Then, “Now lettest Thou Thy servant depart…”, Trisagion, through Our Father…, the resurrectional troparion, Glory…, Now & ever…, 
+The prophet called thee the cloud of the everlasting Light, O Virgin; for Christ our God, the Word of the Father, Who shone forth from thee, descending from thee like the dew upon the fleece, hath enlightened the world and abolished deception. We entreat thee, O all-pure one: Cease thou never to beseech Him earnestly in behalf of us who confess thee to be the true Theotokos.
+
+*Then, “Now lettest Thou Thy servant depart…”, Trisagion, through Our Father…, the resurrectional troparion, Glory…, Now & ever…
 
 # Saturday Evening, at Great Vespers
 
@@ -88,14 +96,14 @@ Thou didst unite God with men, O Mistress. Thou alone didst call our mortal esse
 
 Let us hymn the Virgin Mary, the glory of the whole world, who sprang forth from men and gave birth unto the Master, the portal of heaven, and the subject of hymnody of the incorporeal hosts and adornment of the faithful; for she hath been shown to be heaven and the temple of the Godhead. Having destroyed the middle-wall of enmity, she hath brought forth peace and opened wide the kingdom. Therefore, having her as the confirmation of our faith, we have as champion the Lord born of her. Wherefore, be of good courage! Yea, be ye of good cheer, O people of God, for He vanquisheth the foe, in that He is almighty!
 
-*Entrance. “O gladsome Light…” And after the Entrance, the appointed server, having made the usual bow to the superior, chanteth the daily prokimenon, in Tone VI— 
+*Entrance. “O gladsome Light…” And after the Entrance, the appointed server, having made the usual bow to the superior, chanteth the daily prokimenon, in Tone VI—*
 
 The Lord is King, He is clothed with majesty. 
 Stichos: The Lord is clothed with strength and He hath girt Himself.
 Stichos: For He hath established the world which shall not be shaken.
 Stichos: Holiness becometh Thy house, O Lord, unto length of days.
 
-*Then the usual litany. “Vouchsafe, O Lord…” The litany: “Let us complete our evening prayer…”, and the rest. And after the exclamation, we chant the sticheron idiomelon of the feast of the church, and performing Litia in the narthex, we chant the stichera of Paul of Amorium, or whatever the superior desireth. And after the, usual prayers, we enter the church proper, chanting the Aposticha stichera, in Tone I—
+*Then the usual litany. “Vouchsafe, O Lord…” The litany: “Let us complete our evening prayer…”, and the rest. And after the exclamation, we chant the sticheron idiomelon of the feast of the church, and performing Litia in the narthex, we chant the stichera of Paul of Amorium, or whatever the superior desireth. And after the, usual prayers, we enter the church proper, chanting the Aposticha stichera, in Tone I—*
 
 By Thy passion have we been freed from passions, O Christ, and by Thy resurrection have we been delivered from corruption. O Lord, glory be to Thee!
 
