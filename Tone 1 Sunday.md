@@ -1,15 +1,9 @@
 # Saturday Evening, at Little Vespers
-
 *On “Lord, I have cried…”, 4 stichera, the composition of our venerable father John of Damascus, in Tone I—*
-
 *Stichos:* From the morning watch until night, from the morning watch let Israel hope in the Lord.
-
 Accept Thou our evening prayers, O holy Lord, and grant us remission of sins, as Thou alone art He Who hath shown forth the resurrection in the world.
-
 *Stichos:* For with the Lord there is mercy, and with Him is plenteous redemption; and He shall redeem Israel out of all his iniquities.
-
-The foregoing sticheron is repeated.
-
+*The foregoing sticheron is repeated.*
 *Stichos:* O praise the Lord, all ye nations; praise Him, all ye peoples.
 
 Encircle Sion and embrace it, O ye people, and therein give glory unto Him Who hath risen from the dead; for He is our God, Who hath delivered us from our iniquities.
