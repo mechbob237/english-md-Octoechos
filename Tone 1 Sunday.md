@@ -1,6 +1,6 @@
-#SATURDAY EVENING AT SMALL VESPERS
+#SATURDAY EVENING AT SMALL VESPERS#
 
-*On “Lord, I have cried…”, 4 stichera, the composition of our venerable father John of Damascus, in Tone I—
+*On “Lord, I have cried…”, 4 stichera, the composition of our venerable father John of Damascus, in Tone I—*
 
 *Stichos:* From the morning watch until night, from the morning watch let Israel hope in the Lord.
 
